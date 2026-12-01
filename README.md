@@ -2,7 +2,7 @@
 A Python application that automates the process of Statistical process control requiring minimal human intervention.
 Intended for internal use case in CDIL.
 Kindly note the input must me provided in .csv format only as .xlsx format is not supported.
-THE APPLICATION IS CAPABLE OF FOLLOWING :-
+
 This Streamlit app generates Cpk and Ppk process-capability reports from uploaded Excel or CSV data.
 
 **Key features**
