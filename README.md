@@ -6,7 +6,7 @@ Kindly note the input must me provided in .csv format only as .xlsx format is no
 This Streamlit app generates Cpk and Ppk process-capability reports from uploaded Excel or CSV data.
 
 **Key features**
-- Supports Excel sheets and CSV files.
+- Supports CSV files.
 - Handles different table layouts:
   - Single numeric column
   - Pooled multiple columns
